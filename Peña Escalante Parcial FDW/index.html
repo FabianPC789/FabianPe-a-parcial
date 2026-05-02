@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo de Cursos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Academia - Catálogo de Cursos</h1>
+      <p>Encuentra el curso ideal para ti</p>
+    </header>
+
+    <section class="filtros">
+      <input type="text" id="buscador" placeholder="Buscar curso..." />
+
+      <div class="botones">
+        <button onclick="filtrarCategoria('Todos')">Todos</button>
+        <button onclick="filtrarCategoria('Programación')">Programación</button>
+        <button onclick="filtrarCategoria('Diseño')">Diseño</button>
+        <button onclick="filtrarCategoria('Data')">Data</button>
+        <button onclick="filtrarCategoria('Ofimática')">Ofimática</button>
+        <button onclick="filtrarCategoria('Marketing')">Marketing</button>
+      </div>
+    </section>
+
+    <main id="app"></main>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="cerrarModal()">×</span>
+        <div id="detalle"></div>
+      </div>
+    </div>
+
+    <section class="contacto">
+      <h2>Formulario de Consulta</h2>
+
+      <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre" />
+        <input type="email" id="correo" placeholder="Correo" />
+
+        <select id="curso">
+          <option value="">Seleccione un curso</option>
+        </select>
+
+        <textarea id="mensaje" placeholder="Mensaje"></textarea>
+
+        <button>Enviar</button>
+        <p id="msg"></p>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
